@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=1.1">
+
+<script src="script.js"></script>
+<script src="script.js?v=1.1"></script>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KMBA Engineering Technologies | Global Product Engineering Solutions</title>
+    <!-- Google Fonts & FontAwesome Infrastructure Links -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Device Adaptive Layout Banner -->
+    <div id="viewSuggestionPopup" class="corporate-popup">
+        <div class="popup-content">
+            <i class="fa-solid fa-circle-info popup-icon"></i>
+            <p id="popupText">Desktop visualization optimized. <span class="popup-link" onclick="triggerAutoViewSwitch()">Switch to Mobile Layout?</span></p>
+            <button class="popup-close" onclick="closePopup()">&times;</button>
+        </div>
+    </div>
+
+    <div class="workspace" id="viewModeContainer">
+        <div class="iframe-container">
+            <div class="site-wrapper">
+
+                <!-- Header Brand Navigation Core with Reference Dropdowns -->
+                <header>
+                    <div class="logo" onclick="navigateTo('home')">
+                        <div class="animated-logo-container">
+                            <img src="KMBA-1.webp" alt="KMBA Business Logo" class="mini-logo-img">
+                        </div>
+                        <span class="brand-text">KMBA <small> ENGINEERING TECHNOLOGIES</small></span>
+                    </div>
+                    
+                    <nav id="siteNav">
+                        <!-- Home link -->
+                        <div class="nav-item-wrapper">
+                            <a href="#home" class="nav-link active" onclick="navigateTo('home')">Home</a>
+                        </div>
+
+                       
+                        <!-- Engineering Capabilities with Industries Dropdown Look -->
+                        <div class="nav-item-wrapper dropdown-trigger-node">
+                            <a href="index1.html" class="nav-link" onclick="navigateTo('services')">
+                                Engineering Services <i class="fa-solid fa-chevron-down nav-arrow"></i>
+                            </a>
+                            <!-- Swipe Dropdown Panel Based on Reference Image (1) -->
+                           
+                        </div>
+
+                      
+
+                    <div class="mobile-nav-toggle" id="hamburger-toggle-btn" onclick="toggleMobileMenu()">
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+                </header>
+
+                <!-- Mobile Overlay Context Menu with Expandable Accordions -->
+                <div class="mobile-menu-overlay" id="mobileMenu">
+                    <a href="#home" onclick="navigateTo('home'); toggleMobileMenu();">Home</a>
+                    
+                    <div class="mobile-menu-divider"></div>
+                    <p class="mobile-group-lbl">Engineering Services</p>
+                    <a href="index1.html" class="sub-m-link" onclick="navigateToContextualTarget('services', 'Automotive'); toggleMobileMenu();">— Automotive </a>
+                    <a href="index1.html" class="sub-m-link" onclick="navigateToContextualTarget('services', 'Industrial Heavy Machinery'); toggleMobileMenu();">— Heavy Machinery</a>
+                    <a href="index1.html" class="sub-m-link" onclick="navigateToContextualTarget('services', 'Aerospace'); toggleMobileMenu();">— contact us</a>
+                    
+                    <div class="mobile-menu-divider"></div>
+                    <p class="mobile-group-lbl">R&D Projects</p>
+                    <a href="#gallery" class="sub-m-link" onclick="navigateToContextualTarget('gallery', 'Engineering R&D'); toggleMobileMenu();">— Engineering and R&D</a>
+                    <a href="#gallery" class="sub-m-link" onclick="navigateToContextualTarget('gallery', 'Digital Enterprise'); toggleMobileMenu();">— Digital Enterprise</a>
+                    <a href="#gallery" class="sub-m-link" onclick="navigateToContextualTarget('gallery', 'Embedded Systems'); toggleMobileMenu();">— Embedded & AI Node</a>
+                    
+                    <div class="mobile-menu-divider"></div>
+                    <a href="#training" onclick="navigateTo('training'); toggleMobileMenu();">Global Training Academy</a>
+                    <a href="#contact" onclick="navigateTo('contact'); toggleMobileMenu();">Contact Us</a>
+                </div>
+
+                <!-- Home / Hero Infrastructure Section -->
+                <section id="home-sec" class="web-section active-section">
+                    <div class="hero-center-container">
+                        <div class="centered-corporate-logo">
+                            <div class="logo-accent-ring"></div>
+                            <img src="KMBA-1.webp" alt="KMBA Engineering Technologies Professional Brand Logo" class="main-center-logo animated-hero-logo">
+                        </div>
+                        
+                        <div class="hero-brand-title">
+                            <h1 class="themed-header-text">KMBA ENGINEERING TECHNOLOGIES</h1>
+                            <p class="hero-tagline">Strategic Product Engineering & Digital Transformation Solutions</p>
+                        </div>
+
+                        <div class="hero-split-grid">
+                            <div class="corporate-card text-left">
+                                <div class="badge" style="margin-bottom: 15px;">ESTD 2023 | GLOBAL OPERATIONS</div>
+                                <p class="lead-text">KMBA Engineering Technologies Private Ltd. is a premier global engineering design and product lifecycle solutions provider. We deliver industry-leading product innovation across Automotive, Aerospace, Defense, Industrial Heavy Machinery, and Advanced Manufacturing ecosystems.</p>
+                                <div class="badge-row">
+                                    <div class="badge"><i class="fa-solid fa-square-check"></i> Make in India Initiative</div>
+                                    <div class="badge"><i class="fa-solid fa-chart-line"></i> Global Delivery Model</div>
+                                    
+                                    <div class="vision-mission-box">
+                                        <strong>Our Vision:</strong> Pioneering advanced engineering solutions and disruptive design technologies for a sustainable global future, empowering enterprises to lead through innovation.
+                                    </div>
+                                    <div class="vision-mission-box">
+                                        <strong>Our Mission:</strong> Delivering world-class turnkey engineering services that enhance operational efficiency while building unmatched client trust through transparency, security, and execution excellence.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="corporate-card engineering-blueprint-card">
+                                <img src="Cabintilting02.webp" alt="Automotive and Aerospace Mechanical Blueprint Model" class="blueprint-graphic">
+                                <div class="blueprint-overlay-text">ER&D CENTRE OF EXCELLENCE</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Services Matrix Infrastructure Section -->
+                <section id="services-sec" class="web-section">
+                    <h2 class="section-title">Core Competency Matrix</h2>
+                    <p class="section-subtitle">Comprehensive product lifecycle management and technological consulting scaled for global OEMs.</p>
+                    
+                    <div class="grid-3">
+                        <div class="corporate-card" id="context-Engineering-R-D">
+                            <div class="icon-box"><i class="fa-solid fa-laptop-code"></i></div>
+                            <h3>Engineering R&D Services</h3>
+                            <p>End-to-end CAD/CAE development structures. Parametric modeling, comprehensive finite element structural simulation (FEA), kinematics, value engineering, and reverse engineering solutions.</p>
+                            <div class="tag-list">
+                                <span class="tag">Product Design</span><span class="tag">CAE / Simulation</span><span class="tag">FEA Analysis</span>
+                            </div>
+                        </div>
+
+                        <div class="corporate-card" id="context-Automotive">
+                            <div class="icon-box"><i class="fa-solid fa-car-side"></i></div>
+                            <h3>Automotive & Mobility Systems</h3>
+                            <p>Enabling next-generation commercial vehicle platforms, electric mobility (EV architectures), and specialized defense tactical assets. Helping global OEMs build smarter, cleaner, and safer ecosystems.</p>
+                            <div class="tag-list">
+                                <span class="tag">M&HCV Architecture</span><span class="tag">E-Mobility EV</span><span class="tag">Defense Solutions</span>
+                            </div>
+                        </div>
+
+                        <div class="corporate-card" id="context-Industrial-Heavy-Machinery">
+                            <div class="icon-box"><i class="fa-solid fa-industry"></i></div>
+                            <h3>Industrial Heavy Machinery</h3>
+                            <p>Optimizing heavy manufacturing machinery, industrial equipment, and tool layouts digitally. We compress development cycles, reduce systemic friction, and engineer automated plant layouts.</p>
+                            <div class="tag-list">
+                                <span class="tag">Digital Enterprise</span><span class="tag">VAVE Engineering</span><span class="tag">Automation Layouts</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Enterprise Project Gallery Section -->
+                <section id="gallery-sec" class="web-section">
+                    <h2 class="section-title">Advanced ER&D Environments</h2>
+                    <p class="section-subtitle">A glimpse inside our specialized cross-functional design facilities, heavy manufacturing labs, and advanced computing hubs.</p>
+                    
+                    <div class="gallery-grid">
+                        <div class="gallery-item" id="context-Digital-Enterprise">
+                            <img src="car.jpeg" alt="Automotive BIW Structural Prototype Platform">
+                            <div class="gallery-caption">
+                                <h4>Automotive BIW Architecture</h4>
+                                <p>Structural design engineering, optimization matrices, and stress simulation pipelines for global commuter lines.</p>
+                            </div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="truck1.jpeg" alt="Heavy CV Wireframe CAD Geometry Mesh">
+                            <div class="gallery-caption">
+                                <h4>M&HCV Surface Topography Mesh</h4>
+                                <p>High-density polygonal surface mesh verification loops for long-haul heavy transportation logistics.</p>
+                            </div>
+                        </div>
+                        <div class="gallery-item" id="context-Aerospace">
+                            <img src="truck2.jpeg" alt="Commercial Fleet Transport Chassis Isometric Scheme">
+                            <div class="gallery-caption">
+                                <h4>Chassis & Rigidity Wireframes</h4>
+                                <p>3D isometric wireframe configuration layouts optimizing component structural rigidity under high payloads.</p>
+                            </div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="WhatsApp Image 2026-06-22 at 15.57.50.jpeg" alt="Powertrain Design Interface">
+                            <div class="gallery-caption">
+                                <h4>Motorcycle Powertrain Synthesis</h4>
+                                <p>High-fidelity modeling of complete powertrain systems using 3DEXPERIENCE platform engines.</p>
+                            </div>
+                        </div>
+                        <div class="gallery-item" id="context-Embedded-Systems">
+                            <img src="WhatsApp Image 2026-06-22 at 15.57.49(3).jpeg" alt="Aerospace Design Review Team">
+                            <div class="gallery-caption">
+                                <h4>Cross-Functional System Review</h4>
+                                <p>Turbine propulsion fluid analysis and configuration management panels.</p>
+                            </div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="WhatsApp Image 2026-06-22 at 15.57.49(1).jpeg" alt="Jet Engine Turbine Visualization">
+                            <div class="gallery-caption">
+                                <h4>Aerospace Turbomachinery</h4>
+                                <p>Complex assembly structures and internal flow design validation benchmarks.</p>
+                            </div>
+                        </div>
+                        <div class="gallery-item" id="context-Artificial-Intelligence">
+                            <img src="WhatsApp Image 2026-06-22 at 15.57.49.jpeg" alt="Smart Plant & Robotics Assembly Facility">
+                            <div class="gallery-caption">
+                                <h4>Digital Manufacturing Floor</h4>
+                                <p>Integration testing between digital manufacturing layouts and real-time robotic assemblies.</p>
+                            </div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="WhatsApp Image 2026-06-22 at 15.57.48(1).jpeg" alt="Product Layout Consulting Session">
+                            <div class="gallery-caption">
+                                <h4>Consumer Electronics Design Optimization</h4>
+                                <p>Form-factor layout analysis and design-for-assembly engineering cycles.</p>
+                            </div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="WhatsApp Image 2026-06-22 at 15.57.48.jpeg" alt="CNC Smart Machine Programming Interface">
+                            <div class="gallery-caption">
+                                <h4>Advanced Tooling & Subtractive CAM</h4>
+                                <p>Multi-axis toolpath simulation, optimization routines, and physical part setups.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Knowledge Architecture Section -->
+                <section id="training-sec" class="web-section">
+                    <h2 class="section-title">Knowledge Architecture & Capability Development</h2>
+                    <p class="section-subtitle">Bridging the critical skills gap between technical academics and modern high-tech enterprise execution.</p>
+                    
+                    <div class="matrix-accordion">
+                        <div class="accordion-node open" id="context-PLM-Track">
+                            <div class="accordion-trigger">
+                                <span>01 / PLM & PRODUCT DESIGN ENGINEERING</span>
+                                <i class="fa-solid fa-chevron-down"></i>
+                            </div>
+                            <div class="accordion-content">
+                                <p>Specialized executive-level workforce training modules: Conceptualization & surface styling modeling, Automotive Body-in-White (BIW) systems, Interior/Exterior Trims, Casting, Forging component design, and Manufacturing Fixtures.</p>
+                                <div class="tag-list" style="margin-top: 10px;">
+                                    <span class="tag">CATIA V5</span><span class="tag">SOLIDWORKS</span><span class="tag">NX Siemens</span><span class="tag">CREO Parametric</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-node" id="context-Software-Licenses">
+                            <div class="accordion-trigger">
+                                <span>02 / QUALITY ENGINEERING & PRODUCT LIFECYCLE</span>
+                                <i class="fa-solid fa-chevron-down"></i>
+                            </div>
+                            <div class="accordion-content">
+                                <p>Deep vertical technical instruction on product engineering data models: 4D Documentation frameworks (DFM, DFA, DFS, DFMEA) alongside root-cause corrective action diagnostics (CAPA Systems & 8D Frameworks).</p>
+                            </div>
+                        </div>
+
+                        <div class="accordion-node">
+                            <div class="accordion-trigger">
+                                <span>03 / INDUSTRIAL INTERNSHIP TRAINING TRACKS</span>
+                                <i class="fa-solid fa-chevron-down"></i>
+                            </div>
+                            <div class="accordion-content">
+                                <p>1 to 2-Month professional technical immersion tracks simulating standard corporate enterprise environments. Features individual skill mapping, benchmark assignments, and industrial R&D projects guided by certified industry experts.</p>
+                                <div class="tag-list" style="margin-top: 10px;">
+                                    <span class="tag">Mechanical R&D</span><span class="tag">Digital Engineering</span><span class="tag">Fullstack Product Track</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Enterprise Contact Portal Section -->
+            
+
+
+
+
+
+                <!-- Footer Operations Section -->
+                <footer>
+                                     
+                   
+               <a href="index3.html" class="footer-link">PRIVACY POLICY, MODERN SLAVERY ACT</a>
+
+                    <p>&copy; 2023 KMBA Engineering Technologies Private Limited. All Rights Reserved. Subject to Global Compliance Metrics.</p>
+                    
+                </footer>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
