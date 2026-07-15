@@ -842,4 +842,142 @@ footer {
     color: #ffffff; /* Hex code for white */
     text-decoration: none;
 }
+/* ==========================================
+   AUTO-ADJUST & RESPONSIVE ENGINE (MOBILE & DESKTOP)
+   ========================================== */
+
+/* --- 1. FLUID TYPOGRAPHY & SPACING --- */
+:root {
+    /* Fluid padding and margins based on viewport width */
+    --fluid-padding: clamp(1.25rem, 3vw, 5rem); /* Scales between 20px and 80px */
+    --fluid-header-text: clamp(2rem, 5vw, 3.2rem); /* Dynamic hero font size */
+    --fluid-section-title: clamp(1.75rem, 4vw, 2.5rem);
+}
+
+/* Apply fluid spacing to sections */
+.web-section {
+    padding: var(--fluid-padding) 5%;
+}
+
+/* --- 2. THEMED HEADERS & TEXT RESIZING --- */
+.themed-header-text {
+    font-size: var(--fluid-header-text);
+    line-height: 1.15;
+}
+
+.section-title {
+    font-size: var(--fluid-section-title);
+}
+
+/* --- 3. FLEXIBLE CONTAINERS & GRID AUTO-FIT --- */
+.site-wrapper {
+    width: 100%;
+    max-width: 1440px; /* Prevents stretching on ultra-wide screens */
+    margin: 0 auto;
+    padding: 0 15px; /* Side safety gutter */
+}
+
+/* Dynamic Grid Systems that scale gracefully down to 280px wide devices */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: clamp(15px, 2.5vw, 30px);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+    gap: clamp(15px, 2vw, 25px);
+}
+
+/* --- 4. MOBILE HAMBURGER BUTTON STYLING --- */
+.mobile-nav-toggle {
+    display: none; /* Hidden on desktop */
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    z-index: 1001;
+}
+
+.mobile-nav-toggle span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px 0;
+    background-color: var(--text-dark);
+    transition: all 0.3s ease;
+    border-radius: 3px;
+}
+
+/* --- 5. BREAKPOINT ADAPTATION --- */
+
+/* --- TABLETS & LANDSCAPE MOBILE (max-width: 968px) --- */
+@media (max-width: 968px) {
+    header {
+        padding: 15px 4%;
+    }
+
+    header nav {
+        display: none; /* Hide standard desktop navigation */
+    }
+
+    .mobile-nav-toggle {
+        display: block; /* Show menu icon */
+    }
+
+    /* Stack Split-Grids to Single Column */
+    .hero-split-grid, 
+    .contact-split {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    /* Reverse order of column assets on mobile for better flow if needed */
+    .hero-split-grid {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+}
+
+/* --- PORTRAIT MOBILE PHONES (max-width: 576px) --- */
+@media (max-width: 576px) {
+    /* Tighten visual hierarchy for compact mobile viewports */
+    header .logo .brand-text {
+        font-size: 1.3rem;
+    }
+    
+    header .logo img.mini-logo-img {
+        height: 40px;
+        width: 40px;
+    }
+
+    .animated-logo-container {
+        width: 48px;
+        height: 48px;
+    }
+
+    .corporate-card {
+        padding: 22px 18px; /* Make cards less padded on mobile to maximize space */
+    }
+
+    .name-inputs {
+        grid-template-columns: 1fr; /* Stack First & Last Name fields vertically */
+        gap: 10px;
+    }
+
+    .location-selector-bar {
+        flex-direction: column; /* Stack tabs on small screens */
+    }
+
+    .loc-tab-btn {
+        padding: 10px;
+    }
+
+    .corporate-popup {
+        width: calc(100% - 30px); /* Fill screen width with clean safety margins */
+        right: 15px;
+        left: 15px;
+    }
+}
 
